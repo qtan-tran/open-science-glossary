@@ -56,6 +56,10 @@ as `alternatives` so existing links keep resolving.
   drafted and maintainer-reviewed on 2026-11-20 (status `reviewed`), plus a
   fact-check pass over the third-wave entries (see docs/BACKLOG-TERMS.md).
   The deferred list of D-5 is now fully drafted.
+- Phase 2 fifth wave: six terms distilled from the maintainer's weekly Open
+  Science Monitor reviews (Retraction, OA Switchboard, European Open Science
+  Cloud (EOSC), OpenAIRE, CRediT, Responsible Research Assessment) drafted
+  on 2026-12-13, status `draft` pending maintainer review.
 
 ## Repository map
 

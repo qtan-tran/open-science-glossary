@@ -41,6 +41,11 @@ edition, cited by its URL.
   `reviewed`): Wikipedia, Wiki Goes MEK, Open Cultural Heritage,
   Digital Heritage, OA monograph (5 new entries, bringing the corpus to
   140).
+- Fifth-wave new terms, drafted 2026-12-13 from the maintainer's weekly
+  Open Science Monitor reviews (status `draft`, maintainer review pending):
+  Retraction, OA Switchboard, European Open Science Cloud (EOSC), OpenAIRE,
+  CRediT, Responsible Research Assessment (6 new entries, bringing the
+  corpus to 146).
 - Typed relationships between terms (PR #9): is-part-of, responds-to,
   enables, contributes-to, constrains, contrasts-with.
 - First-wave new terms (D-5), maintainer-reviewed on 2026-11-20 (status
