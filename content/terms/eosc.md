@@ -6,7 +6,7 @@ alternatives:
 themes:
 - "infrastructure"
 - "policy"
-status: "draft"
+status: "reviewed"
 date_created: "2026-12-13"
 date_last_changed: "2026-12-13"
 sources:

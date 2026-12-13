@@ -88,10 +88,11 @@ The five remaining deferred terms, drafted and maintainer-reviewed on
 - `open-cultural-heritage.md`, `digital-heritage.md` (heritage context)
 - `oa-monograph.md` (BPC/humanities context)
 
-## Fifth wave (drafted 2026-12-13, status `draft`, maintainer review pending)
+## Fifth wave (maintainer-approved 2026-12-13, status `reviewed`)
 
 Six new terms distilled from the maintainer's weekly Open Science Monitor
-reviews (maintainer selection 2026-12-13, items 1-6 of the review list):
+reviews, drafted and maintainer-reviewed on 2026-12-13 (maintainer selection
+2026-12-13, items 1-6 of the review list):
 
 - `retraction.md` (COAR Retraction Task Force, W47)
 - `oa-switchboard.md` (OASPA progress update, W49 headline)
