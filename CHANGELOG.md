@@ -42,7 +42,8 @@ edition, cited by its URL.
   Digital Heritage, OA monograph (5 new entries, bringing the corpus to
   140).
 - Fifth-wave new terms, drafted 2026-12-13 from the maintainer's weekly
-  Open Science Monitor reviews (status `draft`, maintainer review pending):
+  Open Science Monitor reviews, maintainer-reviewed on 2026-12-13 (status
+  `reviewed`):
   Retraction, OA Switchboard, European Open Science Cloud (EOSC), OpenAIRE,
   CRediT, Responsible Research Assessment (6 new entries, bringing the
   corpus to 146).

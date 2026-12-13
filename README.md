@@ -59,7 +59,7 @@ as `alternatives` so existing links keep resolving.
 - Phase 2 fifth wave: six terms distilled from the maintainer's weekly Open
   Science Monitor reviews (Retraction, OA Switchboard, European Open Science
   Cloud (EOSC), OpenAIRE, CRediT, Responsible Research Assessment) drafted
-  on 2026-12-13, status `draft` pending maintainer review.
+  and maintainer-reviewed on 2026-12-13 (status `reviewed`).
 
 ## Repository map
 
